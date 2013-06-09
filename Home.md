@@ -1,1 +1,1 @@
-Welcome to the SageMathematics-raspi wiki!
+Welcome to the Sage Mathematics for Raspberry Pi wiki.
