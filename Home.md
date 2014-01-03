@@ -2,4 +2,4 @@
 
 * [FAQ](FAQ)
 * [Troubleshooting](Troubleshooting)
-* [Compilation Instructions for Nerds](Compilation_Instructions)
+* [Compilation Instructions for Nerds](Compilation-Instructions)
