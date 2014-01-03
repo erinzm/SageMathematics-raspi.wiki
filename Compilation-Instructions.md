@@ -28,7 +28,7 @@ cd sage-6.0
 
 ##BEFORE EVERY BUILD ATTEMPT,
 ##RUN THESE COMMANDS!
-````bash
+````shell
 export CFLAGS="-mfloat-abi=hard $CFLAGS"
 export CXXFLAGS="-mfloat-abi=hard $CXXFLAGS"
 ````
