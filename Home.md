@@ -1,1 +1,5 @@
-Welcome to the Sage Mathematics for Raspberry Pi wiki.
+# Sage Math Raspberry Pi Wiki
+
+    * [FAQ](FAQ)
+    * [Troubleshooting](Troubleshooting)
+    * [Compilation Instructions for Nerds](Compilation_Instructions)
