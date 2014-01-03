@@ -14,3 +14,12 @@ sudo apt-get install gfortran-4.7 && \
 sudo apt-get install texlive-latex-base && \
 sudo apt-get install m4
 ````
+
+OK. Let's get the source:
+`wget http://boxen.math.washington.edu/home/sagemath/sage-mirror/src/sage-6.0.tar.gz`
+
+Extract it and `cd` in:
+````
+tar zxvf sage-6.0.tar.gz
+cd sage-6.0
+````
