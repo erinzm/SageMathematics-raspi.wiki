@@ -1,5 +1,5 @@
 # Sage Math Raspberry Pi Wiki
 
-* [FAQ](FAQ)
-* [Troubleshooting](Troubleshooting)
-* [Compilation Instructions for Nerds](Compilation-Instructions)
+* [FAQ](wiki/FAQ)
+* [Troubleshooting](wiki/Troubleshooting)
+* [Compilation Instructions for Nerds](wiki/Compilation-Instructions)
