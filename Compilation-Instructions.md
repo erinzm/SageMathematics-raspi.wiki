@@ -5,7 +5,7 @@ Because we need *so* much space to do stuff, let's go to Advanced Options -> Mem
 Expand your filesystem too!
 Then finish. Select Reboot Now: Yes.
 We need some dependencies, let's just `apt-get` them:
-````
+````bash
 sudo apt-get update && \
 sudo apt-get upgrade && \
 sudo apt-get install imagemagick && \
@@ -16,10 +16,19 @@ sudo apt-get install m4
 ````
 
 OK. Let's get the source:
-`wget http://boxen.math.washington.edu/home/sagemath/sage-mirror/src/sage-6.0.tar.gz`
+````bash
+wget http://boxen.math.washington.edu/home/sagemath/sage-mirror/src/sage-6.0.tar.gz
+````
 
 Extract it and `cd` in:
-````
+````bash
 tar zxvf sage-6.0.tar.gz
 cd sage-6.0
+````
+
+#BEFORE EVERY BUILD ATTEMPT,
+#RUN THESE COMMANDS!
+````bash
+export CFLAGS="-mfloat-abi=hard $CFLAGS"
+export CXXFLAGS="-mfloat-abi=hard $CXXFLAGS"
 ````
