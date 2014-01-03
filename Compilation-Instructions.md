@@ -5,3 +5,12 @@ Because we need *so* much space to do stuff, let's go to Advanced Options -> Mem
 Expand your filesystem too!
 Then finish. Select Reboot Now: Yes.
 We need some dependencies, let's just `apt-get` them:
+````
+sudo apt-get update && \
+sudo apt-get upgrade && \
+sudo apt-get install imagemagick && \
+sudo apt-get install gcc-4.7 && \
+sudo apt-get install gfortran-4.7 && \
+sudo apt-get install texlive-latex-base && \
+sudo apt-get install m4
+````
