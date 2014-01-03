@@ -32,3 +32,9 @@ cd sage-6.0
 export CFLAGS="-mfloat-abi=hard $CFLAGS"
 export CXXFLAGS="-mfloat-abi=hard $CXXFLAGS"
 ````
+That tells `make` that we need to use hard float arithmetic (hardware FPU).
+
+Now, for the _*BIG MOMENT*_!!!
+````bash
+make
+```` 
