@@ -31,8 +31,11 @@ cd sage-6.0
 ````bash
 export CFLAGS="-mfloat-abi=hard $CFLAGS"
 export CXXFLAGS="-mfloat-abi=hard $CXXFLAGS"
+export FC="gfortran-4.7"
 ````
-That tells `make` that we need to use hard float arithmetic (hardware FPU).
+
+The first 2 lines tell `make` that we need to use hard float arithmetic (hardware FPU).
+Setting `$FC` prevents an error when configuring ATLAS: `Cannot execute Fortran compiler ($FC)!`
 
 Now, for the _*BIG MOMENT*_!!!
 ````bash
