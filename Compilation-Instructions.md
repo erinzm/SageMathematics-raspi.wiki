@@ -34,10 +34,12 @@ cd sage-6.0
 export CFLAGS="-mfloat-abi=hard $CFLAGS"
 export CXXFLAGS="-mfloat-abi=hard $CXXFLAGS"
 export FC="gfortran-4.7"
+export SAGE_INSTALL_GCC=no
 ````
 
 The first 2 lines tell `make` that we need to use hard float arithmetic (hardware FPU).
 Setting `$FC` prevents an error when configuring ATLAS: `Cannot execute Fortran compiler ($FC)!`
+Setting `$SAGE_INSTALL_GCC` to no prevents Sage building GCC from source, which takes *way* too long.
 
 Now, for the _*BIG MOMENT*_!!!
 ````bash
