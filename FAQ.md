@@ -2,7 +2,7 @@
 
 What is Sage?
 ==============
-<sagemath.org> ;-)
+[sagemath.org](http://sagemath.org) ;-)
 
 What can it do?
 ================
