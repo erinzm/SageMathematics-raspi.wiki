@@ -50,7 +50,7 @@ OK. Let's just wait - I'd suggest watching ~~a few~~ all of your favorite movies
 
 After a couple of days, it should fail on `libm4ri(e)`.
 OK. Let's do a `sudo shutdown -r now` to reboot, then cd back to our build directory.
-Do all of those annoying `export ...` commands again, now let's find 2 flash drives.
+Now let's find 2 flash drives.
 Preferably, these *should* be >= 1 gB.
 Plug em' in!
 Now you'd better know if you have anything on them - the next step will wipe them,
@@ -76,3 +76,8 @@ swapon -s
 free -k
 ````
 Each command should report *lots* of swap.
+
+Do all of those annoying `export ...` commands again, then just do the magic command in the build directory:
+````bash
+make
+````
