@@ -45,3 +45,28 @@ Now, for the _*BIG MOMENT*_!!!
 ````bash
 make
 ```` 
+
+OK. Let's just wait - I'd suggest watching ~~a few~~ all of your favorite movies, or just go about life as normal (-;.
+
+After a couple of days, it should fail on `libm4ri(e)`.
+OK. Let's do a `sudo shutdown -r now` to reboot, then cd back to our build directory.
+Do all of those annoying `export ...` commands again, now let's find 2 flash drives.
+Preferably, these *should* be >= 1 gB.
+Plug em' in!
+Let's make some mount points:
+````bash
+sudo mkdir /mnt/stick1
+sudo mkdir /mnt/stick2
+````
+Now you'd better know if you have anything on them - the next step will wipe them,
+and make an `ext4` filesystem on each:
+````bash
+sudo mkfs.ext4 /dev/sda
+sudo mkfs.ext4 /dev/sdb
+````
+If those `/dev/sd*`s aren't matching your devices, just `ls /dev/sd*` and find out how to replace them.
+Answer `y` if it asks "Proceed anyway?".
+
+Figure out how big each stick is.
+
+
