@@ -61,12 +61,42 @@ sudo mkdir /mnt/stick2
 Now you'd better know if you have anything on them - the next step will wipe them,
 and make an `ext4` filesystem on each:
 ````bash
-sudo mkfs.ext4 /dev/sda
-sudo mkfs.ext4 /dev/sdb
+sudo mkfs.ext4 /dev/sda1
+sudo mkfs.ext4 /dev/sdb1
 ````
 If those `/dev/sd*`s aren't matching your devices, just `ls /dev/sd*` and find out how to replace them.
 Answer `y` if it asks "Proceed anyway?".
 
-Figure out how big each stick is.
+Figure out how much space each stick has available by `df -h <device location in /dev/sd** format>`.
+Now you need to write those sizes down - They'll be important.
+Mount each stick:
+````bash
+sudo mount -t ext4 /dev/sda1 /mnt/stick1
+sudo mount -t ext4 /dev/sdb1 /mnt/stick2
+````
+
+Now multiply each of those sizes by 3/4, and drop everything after the decimal.
+Then `cd` to each, and do:
+````bash
+dd if=/dev/zero of=/mnt/stick<insert number>/swap bs=1M count=<insert computed size here>
+````
+
+Now we need to tell Linux that each is a swap file and they need to be used.
+You'll need to do this every time you reboot:
+````bash
+sudo mkswap /mnt/stick1/swap
+sudo mkswap /mnt/stick2/swap
+sudo swapon /mnt/stick1/swap
+sudo swapon /mnt/stick2/swap
+````
+
+Check that it's working:
+````bash
+swapon -s
+free -k
+````
+Each command should report *lots* of swap.
+
+
 
 
