@@ -75,11 +75,14 @@ sudo mount -t ext4 /dev/sda1 /mnt/stick1
 sudo mount -t ext4 /dev/sdb1 /mnt/stick2
 ````
 
-Now multiply each of those sizes by 3/4, and drop everything after the decimal.
-Then `cd` to each, and do:
+Now multiply each of those sizes by 7/8, and drop everything after the decimal.
+##BE VERY CAREFUL WITH `dd`: YOU CAN WIPE YOUR COMPUTER COMPLETELY:
+###You'll lose *ALL* the files.
+Then `cd` to each `/mnt/stick*` mount point, and while there, do:
 ````bash
-dd if=/dev/zero of=/mnt/stick<insert number>/swap bs=1M count=<insert computed size here>
+dd if=/dev/zero of=swap bs=1M count=<insert computed size here>
 ````
+It may take awhile.
 
 Now we need to tell Linux that each is a swap file and they need to be used.
 You'll need to do this every time you reboot:
