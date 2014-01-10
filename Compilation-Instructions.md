@@ -82,3 +82,10 @@ Do all of those annoying `export ...` commands again, then just do the magic com
 ````bash
 make
 ````
+
+It'll *probably* fail again on `cvxopts`, just do
+````bash
+sudo ln /usr/lib/gcc/arm-linux-gnueabihf/4.7/libgfortran* /usr/lib
+````
+
+and `make` again.
