@@ -10,6 +10,7 @@ sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install imagemagick
 sudo apt-get install gcc-4.7
+sudo apt-get install g++-4.7
 sudo apt-get install gfortran-4.7
 sudo apt-get install texlive-latex-base
 sudo apt-get install m4
