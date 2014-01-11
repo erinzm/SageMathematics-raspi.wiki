@@ -99,9 +99,8 @@ Do `nano spkg-install`, then find the line
 ````bash
 armv7l)
 ````
-and change it to `armv6l)`.
-Now do ./spkg-install
-After that finished, `exit`, and 
+and change it to `armv7l|armv6l)`.
+Just `exit`, and 
 ````bash
 make
 ````
