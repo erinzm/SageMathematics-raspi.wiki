@@ -90,18 +90,11 @@ sudo ln /usr/lib/gcc/arm-linux-gnueabihf/4.7/libgfortran* /usr/lib
 
 and `make` again.
 
-When the build stops at `tachyon`, just do
-````bash
-(cd local/var/tmp/sage/build/tachyon-0.98.9.p5' && '../../../../../../sage --sh')
-````
-from the build directory.
-Do `nano spkg-install`, then find the line
-````bash
-armv7l)
-````
-and change it to `armv7l|armv6l)`.
-Just `exit`, and 
+When the build stops at `tachyon`, we need to `cd` to `build/pkgs/tachyon`.
+Then `nano spkg-install`, and replace the line `armv7l)` with `armv7l|armv6l)`.
+Save, `cd` back to the build directory, and
 ````bash
 make
 ````
-again.
+
+
