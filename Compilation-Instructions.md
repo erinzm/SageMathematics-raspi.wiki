@@ -87,5 +87,5 @@ It'll *probably* fail again on `cvxopts`, just do
 ````bash
 sudo ln /usr/lib/gcc/arm-linux-gnueabihf/4.7/libgfortran* /usr/lib
 ````
-
+and all the `export...`s;
 and `make` again.
