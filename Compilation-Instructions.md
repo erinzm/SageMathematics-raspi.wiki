@@ -97,4 +97,6 @@ Save, `cd` back to the build directory, and
 make
 ````
 
+That'll finish. Now just do `./sage`, and off you go!
 
+> ArchimedesPi
