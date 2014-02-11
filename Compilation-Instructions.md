@@ -47,7 +47,7 @@ Now, for the _*BIG MOMENT*_!!!
 make
 ```` 
 
-OK. Let's just wait - I'd suggest watching ~~a few~~ all of your favorite movies, or just go about life as normal (-;.
+OK. Let's just wait - I'd suggest watching ~~a few~~ all of your favorite movies, making a large meal, programming something else, sleeping or just go about life as normal (-;.
 
 After a couple of days, it should fail on `libm4ri(e)`.
 OK. Let's do a `sudo shutdown -r now` to reboot, then cd back to our build directory.
@@ -56,7 +56,7 @@ Preferably, these *should* be >= 1 gB.
 Plug em' in!
 Now you'd better know if you have anything on them - they'll be wiped.
 
-Now tell Linux make swap and swap onto them:
+Now tell Linux to make swap and swap onto the drives:
 ````bash
 sudo mkswap /dev/sda
 sudo mkswap /dev/sdb
