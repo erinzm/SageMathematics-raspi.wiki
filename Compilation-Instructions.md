@@ -54,16 +54,9 @@ OK. Let's do a `sudo shutdown -r now` to reboot, then cd back to our build direc
 Now let's find 2 flash drives.
 Preferably, these *should* be >= 1 gB.
 Plug em' in!
-Now you'd better know if you have anything on them - the next step will wipe them,
-and make an `ext4` filesystem on each:
-````bash
-sudo mkfs.ext4 /dev/sda
-sudo mkfs.ext4 /dev/sdb
-````
-If those `/dev/sd*`s aren't matching your devices, just `ls /dev/sd*` and find out how to replace them.
-Answer `y` if it asks "Proceed anyway?".
+Now you'd better know if you have anything on them - they'll be wiped.
 
-Now tell Linux to swap onto them:
+Now tell Linux make swap and swap onto them:
 ````bash
 sudo mkswap /dev/sda
 sudo mkswap /dev/sdb
