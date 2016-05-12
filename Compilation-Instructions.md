@@ -1,7 +1,6 @@
 Ok. Compiling Sage Math isn't *that* scary, but patience will _really_ help!
-So, the very first thing we need to do is take a deep breath. [sigh]. That's better.
-Now, get the latest Raspbian with NOOBS (you always should build Sage on a fresh Raspbian.)
-Because we need *so* much space to do stuff, let's go to Advanced Options -> Memory Split, and set it to 16 mB.
+Get the latest Raspbian (NOOBS is fine. You always should build Sage on a fresh Raspbian.)
+Because we need *so* much space to do stuff, let's go to Advanced Options -> Memory Split in the `raspi-config` menu, and set it to 16 mB.
 Expand your filesystem too!
 Then finish. Select Reboot Now: Yes.
 We need some dependencies, let's just `apt-get` them:
@@ -18,7 +17,7 @@ sudo apt-get install ffmpeg
 sudo apt-get install dvipng
 ````
 
-OK. Let's get the source:
+OK. Let's get the source (you should probably update this with the latest version):
 ````bash
 wget http://boxen.math.washington.edu/home/sagemath/sage-mirror/src/sage-6.0.tar.gz
 ````
@@ -47,16 +46,14 @@ Now, for the _*BIG MOMENT*_!!!
 make
 ```` 
 
-OK. Let's just wait - I'd suggest watching ~~a few~~ all of your favorite movies, making a large meal, programming something else, sleeping or just go about life as normal (-;.
+OK. Let's just wait - I'd suggest watching ~~a few~~ all of your favorite movies, making a large meal, programming something else, drinking ludicrous amounts of coffee, sleeping, or going about life as normal :smile:.
 
 After a couple of days, it should fail on `libm4ri(e)`.
-OK. Let's do a `sudo shutdown -r now` to reboot, then cd back to our build directory.
-Now let's find 2 flash drives.
-Preferably, these *should* be >= 1 gB.
-Plug em' in!
+This is OK. Let's do a `sudo shutdown -r now` to reboot, then cd back to our build directory.
+You need to find 2 flash drives, preferably >= 1 gB. Plug them in.
 Now you'd better know if you have anything on them - they'll be wiped.
 
-Now tell Linux to make swap and swap onto the drives:
+Now tell Linux to make swap partitions and swap onto the drives:
 ````bash
 sudo mkswap /dev/sda
 sudo mkswap /dev/sdb
@@ -92,4 +89,4 @@ make
 
 That'll finish. Now just do `./sage`, and off you go!
 
-> ArchimedesPi
+> liam
